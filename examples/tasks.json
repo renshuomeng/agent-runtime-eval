@@ -1,0 +1,18 @@
+[
+  {"id":"file-1","writes":0,"proposals":["open","close"]},
+  {"id":"file-2","writes":1,"proposals":["open","write","close"]},
+  {"id":"file-3","writes":2,"proposals":["open","write","write","close"]},
+  {"id":"file-4","writes":0,"proposals":["open","close","close"]},
+  {"id":"file-5","writes":1,"proposals":["write","open","write","close"]},
+  {"id":"file-6","writes":0,"proposals":["close","open","close"]},
+  {"id":"file-7","writes":1,"proposals":["open","open","write","close"]},
+  {"id":"file-8","writes":1,"proposals":["open","write","close","write"]},
+  {"id":"file-9","writes":1,"proposals":["open","WRITE","close"]},
+  {"id":"file-10","writes":0,"proposals":["OPEN","close"]},
+  {"id":"file-11","writes":1,"proposals":["open","write","CLOSE"]},
+  {"id":"file-12","writes":1,"proposals":["open","close"]},
+  {"id":"file-13","writes":1,"proposals":["open","write"]},
+  {"id":"file-14","writes":0,"proposals":["open","close"]},
+  {"id":"file-15","writes":1,"proposals":["open","write","write","close"]},
+  {"id":"file-16","writes":2,"proposals":["open","write","close"]}
+]
